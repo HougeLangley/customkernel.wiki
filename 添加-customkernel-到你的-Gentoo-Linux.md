@@ -5,6 +5,9 @@
 将下面的内容复制粘贴到 customkernel 中
 
 `[customkernel]`
+
 `location = /var/db/repos/customkernel`
+
 `sync-type = git`
+
 `sync-uri = https://github.com/HougeLangley/customkernel.git`
