@@ -1,6 +1,6 @@
 首先在这个目录下创建一个源
 
-`/etc/portage/repos.conf/customkernel`
+`/etc/portage/repos.conf/customkernel.conf`
 
 将下面的内容复制粘贴到 customkernel 中
 
